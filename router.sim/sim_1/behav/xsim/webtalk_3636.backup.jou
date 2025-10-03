@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue May 21 16:50:31 2024
+# Process ID: 3636
+# Current directory: D:/University/Test_Design_Technique/Labs/LAB23/vivado_project/router/router.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source D:/University/Test_Design_Technique/Labs/LAB23/vivado_project/router/router.sim/sim_1/behav/xsim/xsim.dir/router_test_top_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: D:/University/Test_Design_Technique/Labs/LAB23/vivado_project/router/router.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: D:/University/Test_Design_Technique/Labs/LAB23/vivado_project/router/router.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source D:/University/Test_Design_Technique/Labs/LAB23/vivado_project/router/router.sim/sim_1/behav/xsim/xsim.dir/router_test_top_behav/webtalk/xsim_webtalk.tcl -notrace

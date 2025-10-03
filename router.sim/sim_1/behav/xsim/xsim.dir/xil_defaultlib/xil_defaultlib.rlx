@@ -1,0 +1,12 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+D:/An/router/router.sim/sim_1/behav/xsim/glbl.v,1605673890,verilog,,,,glbl,,uvm,,,,,,
+D:/An/router/router.srcs/sim_1/new/router_io.sv,1718028582,systemVerilog,,D:/An/router/router.srcs/sim_1/new/test.sv,,router_io,,uvm,,,,,,
+D:/An/router/router.srcs/sim_1/new/router_test_top.sv,1718031960,systemVerilog,,,,router_test_top,,uvm,,,,,,
+D:/An/router/router.srcs/sim_1/new/test.sv,1718042108,systemVerilog,,D:/An/router/router.srcs/sim_1/new/router_test_top.sv,,test,,uvm,,,,,,
+D:/An/router/router.srcs/sources_1/new/arbiter.v,1718031224,verilog,,D:/An/router/router.srcs/sources_1/new/port_in.v,,arbiter,,uvm,,,,,,
+D:/An/router/router.srcs/sources_1/new/port_in.v,1718032150,verilog,,D:/An/router/router.srcs/sources_1/new/port_out.v,,port_in,,uvm,,,,,,
+D:/An/router/router.srcs/sources_1/new/port_out.v,1718030332,verilog,,D:/An/router/router.srcs/sources_1/new/router.v,,port_out,,uvm,,,,,,
+D:/An/router/router.srcs/sources_1/new/router.v,1718030472,verilog,,,,router,,uvm,,,,,,

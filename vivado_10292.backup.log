@@ -1,0 +1,152 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Apr  4 10:22:34 2024
+# Process ID: 10292
+# Current directory: D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10272 D:\University\Test_Design_Technique\Labs\LAB2\vivado_project\router\router.xpr
+# Log file: D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/vivado.log
+# Journal file: D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.xpr
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1159.629 ; gain = 0.000
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'router_test_top' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj router_test_top_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.srcs/sources_1/new/arbiter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module arbiter
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.srcs/sources_1/new/port_in.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module port_in
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.srcs/sources_1/new/port_out.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module port_out
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.srcs/sources_1/new/router.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module router
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.sim/sim_1/behav/xsim'
+"xelab -wto 7787c3940deb436589df04f06fc53c13 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot router_test_top_behav xil_defaultlib.router_test_top xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 7787c3940deb436589df04f06fc53c13 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot router_test_top_behav xil_defaultlib.router_test_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4100] "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.sim/sim_1/behav/xsim/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.sim/sim_1/behav/xsim/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.router_io
+Compiling module xil_defaultlib.test
+Compiling module xil_defaultlib.port_in
+Compiling module xil_defaultlib.arbiter
+Compiling module xil_defaultlib.port_out
+Compiling module xil_defaultlib.router_default
+Compiling module xil_defaultlib.router_test_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot router_test_top_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "router_test_top_behav -key {Behavioral:sim_1:Functional:router_test_top} -tclbatch {router_test_top.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source router_test_top.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 10000000
+reset() starts here
+reset() finishes here
+gen() starts here
+[160000] payload[0]: 181
+[160000] payload[1]: 6
+[160000] payload[2]: 56
+[160000] payload[3]: 189
+[160000] payload[4]: 183
+[160000] payload[5]: 60
+[160000] payload[6]: 10
+[160000] payload[7]: 108
+[160000] payload[8]: 66
+[160000] payload[9]: 66
+[160000] payload[10]: 41
+[160000] payload[11]: 250
+[160000] payload[12]: 126
+[160000] payload[13]: 51
+[160000] payload[14]: 102
+[160000] payload[15]: 193
+[160000] payload[16]: 118
+[160000] payload[17]: 144
+[160000] payload[18]: 187
+[160000] payload[19]: 244
+[160000] payload[20]: 195
+[160000] payload[21]: 33
+gen() finishes here
+send() starts here
+send_addrs() starts here
+Source address: 3
+Destination address: 7
+send_addrs() finishes here
+send_pad() starts here
+send_pad() finishes here
+send_payload() starts here
+get_payload() starts here
+send_payload() finishes here
+send() finishes here
+[1975000] pkt2cmp_payload[0]: 181
+[1975000] pkt2cmp_payload[1]: 6
+[1975000] pkt2cmp_payload[2]: 56
+[1975000] pkt2cmp_payload[3]: 189
+[1975000] pkt2cmp_payload[4]: 183
+[1975000] pkt2cmp_payload[5]: 60
+[1975000] pkt2cmp_payload[6]: 10
+[1975000] pkt2cmp_payload[7]: 108
+[1975000] pkt2cmp_payload[8]: 66
+[1975000] pkt2cmp_payload[9]: 66
+[1975000] pkt2cmp_payload[10]: 41
+[1975000] pkt2cmp_payload[11]: 250
+[1975000] pkt2cmp_payload[12]: 126
+[1975000] pkt2cmp_payload[13]: 51
+[1975000] pkt2cmp_payload[14]: 102
+[1975000] pkt2cmp_payload[15]: 193
+[1975000] pkt2cmp_payload[16]: 118
+[1975000] pkt2cmp_payload[17]: 144
+[1975000] pkt2cmp_payload[18]: 187
+[1975000] pkt2cmp_payload[19]: 244
+[1975000] pkt2cmp_payload[20]: 195
+[1975000] pkt2cmp_payload[21]: 33
+get_payload() finishes here
+PASSED: 22 received packets are IDENTICAL with 22 sent packets
+$finish called at time : 1975 ns : File "D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.srcs/sim_1/new/test.sv" Line 9
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'router_test_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 10000000
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 1159.629 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Apr  4 10:23:41 2024...

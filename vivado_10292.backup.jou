@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Apr  4 10:22:34 2024
+# Process ID: 10292
+# Current directory: D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent10272 D:\University\Test_Design_Technique\Labs\LAB2\vivado_project\router\router.xpr
+# Log file: D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/vivado.log
+# Journal file: D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/University/Test_Design_Technique/Labs/LAB2/vivado_project/router/router.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source router_test_top.tcl
+close_sim

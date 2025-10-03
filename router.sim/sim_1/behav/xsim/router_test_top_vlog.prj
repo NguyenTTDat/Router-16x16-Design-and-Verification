@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../router.srcs/sources_1/new/arbiter.v" \
+"../../../../router.srcs/sources_1/new/port_in.v" \
+"../../../../router.srcs/sources_1/new/port_out.v" \
+"../../../../router.srcs/sources_1/new/router.v" \
+
+sv xil_defaultlib  \
+"../../../../router.srcs/sim_1/new/router_io.sv" \
+"../../../../router.srcs/sim_1/new/test.sv" \
+"../../../../router.srcs/sim_1/new/router_test_top.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
